@@ -1,0 +1,200 @@
+// Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit (field-studio-explorer-kit) — tangent-framed cubic organic loft
+requires [capability("capability.invoke")];
+
+let m_rugged_field_case_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.42000,0.00000,-0.26000],[-0.27680,0.00419,-0.26000],[-0.20758,0.01688,-0.26000],[-0.16407,0.03867,-0.26000],[-0.14267,0.07317,-0.26000],[-0.14267,0.14683,-0.26000],[-0.16407,0.18133,-0.26000],[-0.20758,0.20312,-0.26000],[-0.27680,0.21581,-0.26000],[-0.42000,0.22000,-0.26000],[-0.56320,0.21581,-0.26000],[-0.63242,0.20312,-0.26000],[-0.67593,0.18133,-0.26000],[-0.69733,0.14683,-0.26000],[-0.69733,0.07317,-0.26000],[-0.67593,0.03867,-0.26000],[-0.63242,0.01688,-0.26000],[-0.56320,0.00419,-0.26000]],[[-0.42000,0.00000,0.00000],[-0.27680,0.00419,0.00000],[-0.20758,0.01688,0.00000],[-0.16407,0.03867,0.00000],[-0.14267,0.07317,0.00000],[-0.14267,0.14683,0.00000],[-0.16407,0.18133,0.00000],[-0.20758,0.20312,0.00000],[-0.27680,0.21581,0.00000],[-0.42000,0.22000,0.00000],[-0.56320,0.21581,0.00000],[-0.63242,0.20312,0.00000],[-0.67593,0.18133,0.00000],[-0.69733,0.14683,0.00000],[-0.69733,0.07317,0.00000],[-0.67593,0.03867,0.00000],[-0.63242,0.01688,0.00000],[-0.56320,0.00419,0.00000]],[[-0.42000,0.00000,0.26000],[-0.27680,0.00419,0.26000],[-0.20758,0.01688,0.26000],[-0.16407,0.03867,0.26000],[-0.14267,0.07317,0.26000],[-0.14267,0.14683,0.26000],[-0.16407,0.18133,0.26000],[-0.20758,0.20312,0.26000],[-0.27680,0.21581,0.26000],[-0.42000,0.22000,0.26000],[-0.56320,0.21581,0.26000],[-0.63242,0.20312,0.26000],[-0.67593,0.18133,0.26000],[-0.69733,0.14683,0.26000],[-0.69733,0.07317,0.26000],[-0.67593,0.03867,0.26000],[-0.63242,0.01688,0.26000],[-0.56320,0.00419,0.26000]]],interpolation:"cubic",samples:2,caps:true});
+let m_tripod_apex_hub_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.18000,1.07008,-0.05672],[0.21078,1.07309,-0.05873],[0.23785,1.08176,-0.06450],[0.25794,1.09504,-0.07336],[0.26863,1.11133,-0.08422],[0.26863,1.12867,-0.09578],[0.25794,1.14496,-0.10664],[0.23785,1.15824,-0.11550],[0.21078,1.16691,-0.12127],[0.18000,1.16992,-0.12328],[0.14922,1.16691,-0.12127],[0.12215,1.15824,-0.11550],[0.10206,1.14496,-0.10664],[0.09137,1.12867,-0.09578],[0.09137,1.11133,-0.08422],[0.10206,1.09504,-0.07336],[0.12215,1.08176,-0.06450],[0.14922,1.07309,-0.05873]],[[0.18000,1.11000,0.00000],[0.21420,1.11422,0.00000],[0.24428,1.12638,0.00000],[0.26660,1.14500,0.00000],[0.27848,1.16784,0.00000],[0.27848,1.19216,0.00000],[0.26660,1.21500,0.00000],[0.24428,1.23362,0.00000],[0.21420,1.24578,0.00000],[0.18000,1.25000,0.00000],[0.14580,1.24578,0.00000],[0.11572,1.23362,0.00000],[0.09340,1.21500,0.00000],[0.08152,1.19216,0.00000],[0.08152,1.16784,0.00000],[0.09340,1.14500,0.00000],[0.11572,1.12638,0.00000],[0.14580,1.11422,0.00000]],[[0.18000,1.07008,0.05672],[0.21078,1.07309,0.05873],[0.23785,1.08176,0.06450],[0.25794,1.09504,0.07336],[0.26863,1.11133,0.08422],[0.26863,1.12867,0.09578],[0.25794,1.14496,0.10664],[0.23785,1.15824,0.11550],[0.21078,1.16691,0.12127],[0.18000,1.16992,0.12328],[0.14922,1.16691,0.12127],[0.12215,1.15824,0.11550],[0.10206,1.14496,0.10664],[0.09137,1.12867,0.09578],[0.09137,1.11133,0.08422],[0.10206,1.09504,0.07336],[0.12215,1.08176,0.06450],[0.14922,1.07309,0.05873]]],interpolation:"cubic",samples:2,caps:true});
+let m_tripod_leg_0_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.73835,0.00795,0.00000],[0.73695,0.00735,-0.00765],[0.73298,0.00562,-0.01414],[0.72702,0.00304,-0.01848],[0.72000,0.00000,-0.02000],[0.71298,0.00000,-0.01848],[0.70702,0.00000,-0.01414],[0.70305,0.00000,-0.00765],[0.70165,0.00000,-0.00000],[0.70305,0.00000,0.00765],[0.70702,0.00000,0.01414],[0.71298,0.00000,0.01848],[0.72000,0.00000,0.02000],[0.72702,0.00304,0.01848],[0.73298,0.00562,0.01414],[0.73695,0.00735,0.00765]],[[0.48091,0.60957,0.00000],[0.47932,0.60884,-0.00880],[0.47479,0.60677,-0.01626],[0.46800,0.60366,-0.02125],[0.46000,0.60000,-0.02300],[0.45200,0.59634,-0.02125],[0.44521,0.59323,-0.01626],[0.44068,0.59116,-0.00880],[0.43909,0.59043,-0.00000],[0.44068,0.59116,0.00880],[0.44521,0.59323,0.01626],[0.45200,0.59634,0.02125],[0.46000,0.60000,0.02300],[0.46800,0.60366,0.02125],[0.47479,0.60677,0.01626],[0.47932,0.60884,0.00880]],[[0.20341,1.19130,0.00000],[0.20163,1.19044,-0.00995],[0.19656,1.18799,-0.01838],[0.18896,1.18433,-0.02402],[0.18000,1.18000,-0.02600],[0.17104,1.17567,-0.02402],[0.16344,1.17201,-0.01838],[0.15837,1.16956,-0.00995],[0.15659,1.16870,-0.00000],[0.15837,1.16956,0.00995],[0.16344,1.17201,0.01838],[0.17104,1.17567,0.02402],[0.18000,1.18000,0.02600],[0.18896,1.18433,0.02402],[0.19656,1.18799,0.01838],[0.20163,1.19044,0.00995]]],interpolation:"cubic",samples:2,caps:true});
+let m_tripod_leg_1_4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.09918,0.00795,0.48355],[-0.09185,0.00735,0.48616],[-0.08424,0.00562,0.48596],[-0.07751,0.00304,0.48297],[-0.07268,0.00000,0.47765],[-0.07049,0.00000,0.47081],[-0.07126,0.00000,0.46349],[-0.07489,0.00000,0.45680],[-0.08082,0.00000,0.45176],[-0.08815,0.00000,0.44914],[-0.09576,0.00000,0.44934],[-0.10249,0.00000,0.45233],[-0.10732,0.00000,0.45765],[-0.10951,0.00304,0.46450],[-0.10874,0.00562,0.47182],[-0.10511,0.00735,0.47851]],[[0.02954,0.60957,0.26060],[0.03796,0.60884,0.26362],[0.04669,0.60677,0.26343],[0.05440,0.60366,0.26004],[0.05992,0.60000,0.25399],[0.06240,0.59634,0.24618],[0.06148,0.59323,0.23781],[0.05728,0.59116,0.23015],[0.05046,0.59043,0.22437],[0.04204,0.59116,0.22135],[0.03331,0.59323,0.22155],[0.02560,0.59634,0.22493],[0.02008,0.60000,0.23099],[0.01760,0.60366,0.23879],[0.01852,0.60677,0.24716],[0.02272,0.60884,0.25482]],[[0.16829,1.19130,0.02028],[0.17780,1.19044,0.02371],[0.18764,1.18799,0.02353],[0.19632,1.18433,0.01977],[0.20252,1.18000,0.01300],[0.20528,1.17567,0.00425],[0.20420,1.17201,-0.00515],[0.19943,1.16956,-0.01376],[0.19171,1.16870,-0.02028],[0.18220,1.16956,-0.02371],[0.17236,1.17201,-0.02353],[0.16368,1.17567,-0.01977],[0.15748,1.18000,-0.01300],[0.15472,1.18433,-0.00425],[0.15580,1.18799,0.00515],[0.16057,1.19044,0.01376]]],interpolation:"cubic",samples:2,caps:true});
+let m_tripod_leg_2_5 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.09918,0.00795,-0.48355],[-0.10511,0.00735,-0.47851],[-0.10874,0.00562,-0.47182],[-0.10951,0.00304,-0.46450],[-0.10732,0.00000,-0.45765],[-0.10249,0.00000,-0.45233],[-0.09576,0.00000,-0.44934],[-0.08815,0.00000,-0.44914],[-0.08082,0.00000,-0.45176],[-0.07489,0.00000,-0.45680],[-0.07126,0.00000,-0.46349],[-0.07049,0.00000,-0.47081],[-0.07268,0.00000,-0.47765],[-0.07751,0.00304,-0.48297],[-0.08424,0.00562,-0.48596],[-0.09185,0.00735,-0.48616]],[[0.02954,0.60957,-0.26060],[0.02272,0.60884,-0.25482],[0.01852,0.60677,-0.24716],[0.01760,0.60366,-0.23879],[0.02008,0.60000,-0.23099],[0.02560,0.59634,-0.22493],[0.03331,0.59323,-0.22155],[0.04204,0.59116,-0.22135],[0.05046,0.59043,-0.22437],[0.05728,0.59116,-0.23015],[0.06148,0.59323,-0.23781],[0.06240,0.59634,-0.24618],[0.05992,0.60000,-0.25399],[0.05440,0.60366,-0.26004],[0.04669,0.60677,-0.26343],[0.03796,0.60884,-0.26362]],[[0.16829,1.19130,-0.02028],[0.16057,1.19044,-0.01376],[0.15580,1.18799,-0.00515],[0.15472,1.18433,0.00425],[0.15748,1.18000,0.01300],[0.16368,1.17567,0.01977],[0.17236,1.17201,0.02353],[0.18220,1.16956,0.02371],[0.19171,1.16870,0.02028],[0.19943,1.16956,0.01376],[0.20420,1.17201,0.00515],[0.20528,1.17567,-0.00425],[0.20252,1.18000,-0.01300],[0.19632,1.18433,-0.01977],[0.18764,1.18799,-0.02353],[0.17780,1.19044,-0.02371]]],interpolation:"cubic",samples:2,caps:true});
+let m_gnss_mast_6 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.20200,1.18000,0.00000],[0.20033,1.18000,-0.00842],[0.19556,1.18000,-0.01556],[0.18842,1.18000,-0.02033],[0.18000,1.18000,-0.02200],[0.17158,1.18000,-0.02033],[0.16444,1.18000,-0.01556],[0.15967,1.18000,-0.00842],[0.15800,1.18000,-0.00000],[0.15967,1.18000,0.00842],[0.16444,1.18000,0.01556],[0.17158,1.18000,0.02033],[0.18000,1.18000,0.02200],[0.18842,1.18000,0.02033],[0.19556,1.18000,0.01556],[0.20033,1.18000,0.00842]],[[0.20000,1.48000,0.00000],[0.19848,1.48000,-0.00765],[0.19414,1.48000,-0.01414],[0.18765,1.48000,-0.01848],[0.18000,1.48000,-0.02000],[0.17235,1.48000,-0.01848],[0.16586,1.48000,-0.01414],[0.16152,1.48000,-0.00765],[0.16000,1.48000,-0.00000],[0.16152,1.48000,0.00765],[0.16586,1.48000,0.01414],[0.17235,1.48000,0.01848],[0.18000,1.48000,0.02000],[0.18765,1.48000,0.01848],[0.19414,1.48000,0.01414],[0.19848,1.48000,0.00765]],[[0.19800,1.72000,0.00000],[0.19663,1.72000,-0.00689],[0.19273,1.72000,-0.01273],[0.18689,1.72000,-0.01663],[0.18000,1.72000,-0.01800],[0.17311,1.72000,-0.01663],[0.16727,1.72000,-0.01273],[0.16337,1.72000,-0.00689],[0.16200,1.72000,-0.00000],[0.16337,1.72000,0.00689],[0.16727,1.72000,0.01273],[0.17311,1.72000,0.01663],[0.18000,1.72000,0.01800],[0.18689,1.72000,0.01663],[0.19273,1.72000,0.01273],[0.19663,1.72000,0.00689]]],interpolation:"cubic",samples:2,caps:true});
+let m_gnss_radome_7 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.18000,1.66422,-0.08211],[0.21420,1.66638,-0.08319],[0.24428,1.67259,-0.08630],[0.26660,1.68211,-0.09106],[0.27848,1.69379,-0.09689],[0.27848,1.70621,-0.10311],[0.26660,1.71789,-0.10894],[0.24428,1.72741,-0.11370],[0.21420,1.73362,-0.11681],[0.18000,1.73578,-0.11789],[0.14580,1.73362,-0.11681],[0.11572,1.72741,-0.11370],[0.09340,1.71789,-0.10894],[0.08152,1.70621,-0.10311],[0.08152,1.69379,-0.09689],[0.09340,1.68211,-0.09106],[0.11572,1.67259,-0.08630],[0.14580,1.66638,-0.08319]],[[0.18000,1.69000,0.00000],[0.21762,1.69362,0.00000],[0.25071,1.70404,0.00000],[0.27526,1.72000,0.00000],[0.28833,1.73958,0.00000],[0.28833,1.76042,0.00000],[0.27526,1.78000,0.00000],[0.25071,1.79596,0.00000],[0.21762,1.80638,0.00000],[0.18000,1.81000,0.00000],[0.14238,1.80638,0.00000],[0.10929,1.79596,0.00000],[0.08474,1.78000,0.00000],[0.07167,1.76042,0.00000],[0.07167,1.73958,0.00000],[0.08474,1.72000,0.00000],[0.10929,1.70404,0.00000],[0.14238,1.69362,0.00000]],[[0.18000,1.66422,0.08211],[0.21420,1.66638,0.08319],[0.24428,1.67259,0.08630],[0.26660,1.68211,0.09106],[0.27848,1.69379,0.09689],[0.27848,1.70621,0.10311],[0.26660,1.71789,0.10894],[0.24428,1.72741,0.11370],[0.21420,1.73362,0.11681],[0.18000,1.73578,0.11789],[0.14580,1.73362,0.11681],[0.11572,1.72741,0.11370],[0.09340,1.71789,0.10894],[0.08152,1.70621,0.10311],[0.08152,1.69379,0.09689],[0.09340,1.68211,0.09106],[0.11572,1.67259,0.08630],[0.14580,1.66638,0.08319]]],interpolation:"cubic",samples:2,caps:true});
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit",parts:[{key:"rugged_field_case",mesh:m_rugged_field_case_1,semantic_id:"made:InstrumentCase#case",color:[0.86000,0.42000,0.08000,1.00000],roughness:0.46,metallic:0.06,shading:"smooth"},{key:"tripod_apex_hub",mesh:m_tripod_apex_hub_2,semantic_id:"made:SurveyTripodHub#hub",color:[0.18000,0.19000,0.21000,1.00000],roughness:0.38,metallic:0.72,shading:"smooth"},{key:"tripod_leg_0",parent:"tripod_apex_hub",mesh:m_tripod_leg_0_3,semantic_id:"made:TripodLeg#leg_0",color:[0.72000,0.74000,0.77000,1.00000],roughness:0.30,metallic:0.84,shading:"smooth"},{key:"tripod_leg_1",parent:"tripod_apex_hub",mesh:m_tripod_leg_1_4,semantic_id:"made:TripodLeg#leg_1",color:[0.72000,0.74000,0.77000,1.00000],roughness:0.30,metallic:0.84,shading:"smooth"},{key:"tripod_leg_2",parent:"tripod_apex_hub",mesh:m_tripod_leg_2_5,semantic_id:"made:TripodLeg#leg_2",color:[0.72000,0.74000,0.77000,1.00000],roughness:0.30,metallic:0.84,shading:"smooth"},{key:"gnss_mast",parent:"tripod_apex_hub",mesh:m_gnss_mast_6,semantic_id:"made:GnssRoverMast#mast",color:[0.20000,0.22000,0.24000,1.00000],roughness:0.36,metallic:0.76,shading:"smooth"},{key:"gnss_radome",parent:"gnss_mast",mesh:m_gnss_radome_7,semantic_id:"made:GnssChokeRingRadome#radome",color:[0.93000,0.94000,0.95000,1.00000],roughness:0.32,metallic:0.06,shading:"smooth"}]});
+
+let dom_ax_1_sockets = "poiesis:hasPlantingSocket poiesis:hasStockingSocket";
+let frame_mesh = assembly.mesh;
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", { mesh: frame_mesh, iterations: 6 });
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", { mesh: frame_mesh, uvs: unwrapped.uvs });
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 20260801, tint: [0.7400, 0.5800, 0.2800], contrast: 0.28, relief: 0.004,
+    bands: [8, 3], band_strength: 0.30, roughness: 0.380, metallic: 0.460
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.7400, 0.5800, 0.2800],
+    roughness: 0.380, metallic: 0.460, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit", topology: true, spatial_index: true
+});
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",swing_twist_rad:[0.05000,0.05000,-3.14000,3.14000],solver_regime:0,bone_length_m:0.60000,segment_mass_kg:4.50000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#pan_tilt_head",parent:0,swing_twist_rad:[0.65000,0.65000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.30000,segment_mass_kg:2.20000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#gnss_rover_mast",parent:1,swing_twist_rad:[0.10000,0.10000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.55000,segment_mass_kg:1.40000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#field_case_lid",parent:0,swing_twist_rad:[0.85000,0.05000,-1.65000,0.05000],solver_regime:1,bone_length_m:0.50000,segment_mass_kg:3.80000,epistemic_tier:1,confidence_q8:242}
+    ]
+});
+let rig_binds = [
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#pan_tilt_head",world_position_m:[0.0,0.516,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#gnss_rover_mast",world_position_m:[0.0,1.031,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#field_case_lid",world_position_m:[0.0,1.547,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+];
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 1.46, actor_group_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit"
+});
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 1.46, actor_group_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+    morph_targets: [
+        { iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+    ]
+});
+let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.02, mass_kg: 11.186, rest_height_m: 1.820,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: -0.008, initial_spring_velocity_m_s: 0.0
+});
+let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.02, mass_kg: 12.614, rest_height_m: 1.820,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: 0.008, initial_spring_velocity_m_s: 0.0
+});
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+    envelope: {
+        length_m: [0.657, 3.066],
+        width_m: [0.504, 2.352],
+        height_m: [0.819, 3.822],
+        mass_kg: [7.735, 18.445]
+    },
+    frame_mass_kg: 11.90,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 11.90 },
+        { mesh: pheno_a.mesh, mass_kg: 11.19 },
+        { mesh: pheno_b.mesh, mass_kg: 12.61 }
+    ],
+    mode_count: 2,
+    affordances: [
+        {action_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#act_record_field_observation",anchor_joint_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/bitemporal_field_journal",category:"physical"},
+        {action_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#act_calibrate_wgs84_anchor",anchor_joint_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/ocs_local_enu_survey",category:"physical"}
+    ],
+    developmental_keyframes: [
+        { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
+        { age_days: 3650.0, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 }
+    ]
+});
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#gtop",
+    metric_regime: "Euclidean",
+    graphs: [{
+        graph_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#poiesis_planting_and_stocking_sockets",
+        role: "SemanticOverlay",
+        morphology: "DirectedMultigraph",
+        anchors: [
+            { domain: "Vertex", cell_index: 0 },
+            { domain: "Vertex", cell_index: 1 },
+            { domain: "Vertex", cell_index: 2 },
+            { domain: "Vertex", cell_index: 3 }
+        ],
+        edges: []
+    }]
+});
+let xpbd_state = capability.invoke("hypermedia.kinetics.step_island_xpbd", {
+    bodies: [
+        { id: "root", position: [0.0, 0.637, 0.0], velocity: [0.0, 0.0, 0.0], radius: 0.392, inv_mass: 0.0 },
+        { id: "coupled", position: [0.0, 1.183, 0.1], velocity: [0.0, 0.0, 0.1], radius: 0.246, inv_mass: 0.05 }
+    ],
+    area_override: { bounds_min: [-24.0, -1.0, -24.0], bounds_max: [24.0, 24.0, 24.0], gravity: [0.0, -9.81, 0.0], linear_damping: 0.22, wind: [0.4, 0.0, 0.2] },
+    dt: 0.016, steps: 4, substeps: 2, ground_y: 0.0
+});
+let nla_eval = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
+    strips: [{name:"rest_alert",start_time:0.00,end_time:1.25,weight:1.0,blend_mode:"replace",start_val:[0.0,0.0,0.0],end_val:[0.0,0.060,0.0],transition:"sine"},{name:"azimuth_horizon_scan",start_time:0.15,end_time:1.37,weight:1.0,blend_mode:"replace",start_val:[0.0,0.0,0.0],end_val:[0.0,0.070,0.0],transition:"sine"},{name:"deploy_field_case",start_time:0.30,end_time:1.49,weight:1.0,blend_mode:"replace",start_val:[0.0,0.0,0.0],end_val:[0.0,0.080,0.0],transition:"sine"}],
+    eval_time: 0.6
+});
+let kf_track = capability.invoke("hypermedia.kinetics.interpolate_keyframes", {
+    keyframes: [
+        { time: 0.0, value: [0.0, 0.0, 0.0] },
+        { time: 0.6, value: [0.0, 0.22, 0.0] },
+        { time: 1.2, value: [0.0, 0.0, 0.0] }
+    ],
+    fps: 24, duration: 1.2, easing: "smoothstep", property: "rotation"
+});
+let ik_chain = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
+    root: [0.0, 0.910, 0.0], target: [0.15, 0.0, 0.15], pole: [0.0, 1.365, 0.35],
+    upper_length: 0.582, lower_length: 0.546
+});
+let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
+    prev_position: [0.0, 0.0, 0.0], prev_rotation: [0.0, 0.0, 0.0, 1.0],
+    curr_position: [0.0, 0.005, 0.05], curr_rotation: [0.0, 0.0218, 0.0, 0.9997], alpha: 0.5, teleport: false
+});
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#lod2", topology: true, spatial_index: true });
+let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#impostor-src", topology: true, spatial_index: false
+});
+let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
+    source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16
+});
+let continuum_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.324, 148.941], base_elevation_m: 512.0, grid_side: 16, record_mode: "strata",
+    strokes: [
+        { op: "raise", x: 8.0, y: 8.0, radius: 4.5, strength: 0.12, falloff: "gaussian" },
+        { op: "smooth", x: 8.0, y: 8.0, radius: 6.0, strength: 0.22, falloff: "gaussian" }
+    ]
+});
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-3.0, 0.0, -3.0], voxel_size: 1.5, grid_dims: [4, 3, 4], epoch_s: 1732060800.0,
+    sources: [{ position: [0.0, 1.092, 0.0], e_amplitude: [4.2, 3.6, 2.8], wavelength_nm: 555.0, phase: 0.0, stokes: [0.12, 0.0, 0.0] }],
+    dipoles: [{ position: [0.0, 0.728, 0.0], dipole_moment: [0.01, 0.03, 0.01], carrier_hz: 7.83, potential_v: 12.0, label: "ambient_field_coupling" }],
+    constitutive: { epsilon_r: 3.4, mu_r: 1.0, conductivity_s_per_m: 0.012, model: "made_world_embodiment_shell", label: "field-studio-explorer-kit emf" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 1, width: 128, height: 128, exposure: 1.25 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+let tone_a = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 440.0, sample_rate: 48000, frames: 2400, amplitude: 0.18 });
+let tone_b = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 880.0, sample_rate: 48000, frames: 1800, amplitude: 0.11 });
+let tone_filt = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: tone_a, mode: "lowpass", cutoff_hz: 968.0, q: 0.72, gain_db: 0.0 });
+let mixed_cue = capability.invoke("hypermedia.acoustics.mix_tracks", {
+    tracks: [
+        { audio: tone_filt, gain: 0.78, offset_seconds: 0.0, fade_in_seconds: 0.01, fade_out_seconds: 0.03 },
+        { audio: tone_b, gain: 0.34, offset_seconds: 0.02, fade_in_seconds: 0.01, fade_out_seconds: 0.02 }
+    ],
+    master_gain: 0.64
+});
+let cue_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
+    audio: mixed_cue, bitrate: 64000, format: "qac", species_id: "field-studio-explorer-kit", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
+});
+let vbc = capability.invoke("qualia.vibe.decompile_merge_and_legislate_cof", {
+    op: "compile_vibe_bytecode",
+    parameters: { source: "actuation.vibe" }
+});
+
+let _chain_used = [xpbd_state, nla_eval, kf_track, ik_chain, motor_fti, spectral_slice];
+let mut asset = { files: [
+    { key: "field-studio-explorer-kit.10d", resource: assembly.container_10d },
+    { key: "field-studio-explorer-kit-pbr.10d", resource: eont_10d.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "lods/impostor.10d", resource: impostor.asset },
+    { key: "field-studio-explorer-kit-gtop.q42", resource: gtop_res.gtop },
+    { key: "field-studio-explorer-kit-material.m64", resource: continuum_m64 },
+    { key: "field-studio-explorer-kit-field.emf", resource: field_emf },
+    { key: "field-studio-explorer-kit-cue.qac", resource: cue_qac },
+    { key: "actuation.vbc", resource: vbc },
+    { key: "surface-albedo.png", resource: surface_pbr_set.colour },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg }
+] };

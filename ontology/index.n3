@@ -1,0 +1,9 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/field-studio-explorer-kit> a poiesis:MadeWorldArtefact ;
+    dct:title "Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket-stocking-aref> .
