@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+  "@id": "https://ns.civics.au/entities/field-studio-explorer-kit",
   "slug": "field-studio-explorer-kit",
   "title": "Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit",
   "source_repo": "poiesis",

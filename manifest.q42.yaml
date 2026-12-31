@@ -1,38 +1,76 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/field-studio-explorer-kit"
-"@type": "HypermediaAssetManifest"
-name: "field-studio-explorer-kit"
-slug: "field-studio-explorer-kit"
-title: "Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/field-studio-explorer-kit
+'@type': poiesis:EngineeredArtefactTwin
+name: field-studio-explorer-kit
+slug: field-studio-explorer-kit
+title: Field Studio Geodesy, Radiometer & Explorer Kit
+domain: made_world
+asset_class: explorer_kit
 fiction: false
 export_ai_tools: true
-dcterms:title: "Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Field Studio Geodesy, Radiometer & Explorer Kit
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: tripod_foot_ground_datum_m64
+  L1: static_kit_frame_with_skl1_explorer_variants
+  L2: wind_tripod_damping_and_instrument_leveling
+  L3: anodised_alloy_optics_weatherproof_polymer
+  L4: field_operator_ergonomics_and_battery_safety
+  L5: gnss_antenna_radiometer_and_variant_sockets
+  L6_QuantumPhysics: spectral_radiometry_and_principled_bsdf_pbr
 artifacts:
-  hmc: "dist/field-studio-explorer-kit.hmc"
-  primary_10d: "dist/field-studio-explorer-kit-pbr.10d"
-  gtop_q42: "dist/field-studio-explorer-kit-gtop.q42"
-  lore_q42: "dist/artefact.q42"
+  hmc: dist/field-studio-explorer-kit.hmc
+  primary_10d: dist/field-studio-explorer-kit-pbr.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/field-studio-explorer-kit-film-h5.10d
+  - dist/derivatives/field-studio-explorer-kit-game-h4-slim.10d
+  - dist/derivatives/field-studio-explorer-kit-cartoon.10d
+  gtop_q42: dist/field-studio-explorer-kit-gtop.q42
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:a670122c2310557ba44b90f8bfb22064acc137e6919285334745cd91ac4da99b"
-  pre_upgrade_sha256: "a670122c2310557ba44b90f8bfb22064acc137e6919285334745cd91ac4da99b"
+  was_derived_from: urn:sha256:a670122c2310557ba44b90f8bfb22064acc137e6919285334745cd91ac4da99b
+  pre_upgrade_sha256: a670122c2310557ba44b90f8bfb22064acc137e6919285334745cd91ac4da99b
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -0.7178
+  - 0.0
+  - -0.4862
+  aabb_max_m:
+  - 0.7178
+  - 1.81
+  - 0.4862
+  coordinate_frame: right_handed_y_up_meters

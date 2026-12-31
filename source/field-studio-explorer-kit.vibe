@@ -28,33 +28,33 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
 let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
     colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
-    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit", topology: true, spatial_index: true
+    albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/field-studio-explorer-kit", topology: true, spatial_index: true
 });
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",swing_twist_rad:[0.05000,0.05000,-3.14000,3.14000],solver_regime:0,bone_length_m:0.60000,segment_mass_kg:4.50000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#pan_tilt_head",parent:0,swing_twist_rad:[0.65000,0.65000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.30000,segment_mass_kg:2.20000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#gnss_rover_mast",parent:1,swing_twist_rad:[0.10000,0.10000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.55000,segment_mass_kg:1.40000,epistemic_tier:1,confidence_q8:242},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#field_case_lid",parent:0,swing_twist_rad:[0.85000,0.05000,-1.65000,0.05000],solver_regime:1,bone_length_m:0.50000,segment_mass_kg:3.80000,epistemic_tier:1,confidence_q8:242}
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub",swing_twist_rad:[0.05000,0.05000,-3.14000,3.14000],solver_regime:0,bone_length_m:0.60000,segment_mass_kg:4.50000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#pan_tilt_head",parent:0,swing_twist_rad:[0.65000,0.65000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.30000,segment_mass_kg:2.20000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#gnss_rover_mast",parent:1,swing_twist_rad:[0.10000,0.10000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.55000,segment_mass_kg:1.40000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#field_case_lid",parent:0,swing_twist_rad:[0.85000,0.05000,-1.65000,0.05000],solver_regime:1,bone_length_m:0.50000,segment_mass_kg:3.80000,epistemic_tier:1,confidence_q8:242}
     ]
 });
 let rig_binds = [
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#pan_tilt_head",world_position_m:[0.0,0.516,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#gnss_rover_mast",world_position_m:[0.0,1.031,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
-        {iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#field_case_lid",world_position_m:[0.0,1.547,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#pan_tilt_head",world_position_m:[0.0,0.516,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#gnss_rover_mast",world_position_m:[0.0,1.031,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://ns.civics.au/entities/field-studio-explorer-kit#field_case_lid",world_position_m:[0.0,1.547,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
 ];
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.46, actor_group_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit"
+    falloff_m: 1.46, actor_group_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://ns.civics.au/entities/field-studio-explorer-kit"
 });
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 1.46, actor_group_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+    falloff_m: 1.46, actor_group_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub", context_iri: "https://ns.civics.au/entities/field-studio-explorer-kit",
     morph_targets: [
-        { iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
-        { iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+        { iri: "https://ns.civics.au/entities/field-studio-explorer-kit#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://ns.civics.au/entities/field-studio-explorer-kit#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
     ]
 });
 let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
@@ -67,7 +67,7 @@ let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
 });
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+    taxon_iri: "https://ns.civics.au/entities/field-studio-explorer-kit",
     envelope: {
         length_m: [0.657, 3.066],
         width_m: [0.504, 2.352],
@@ -82,8 +82,8 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        {action_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#act_record_field_observation",anchor_joint_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/bitemporal_field_journal",category:"physical"},
-        {action_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#act_calibrate_wgs84_anchor",anchor_joint_iri:"https://qualia.poiesis.org/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/ocs_local_enu_survey",category:"physical"}
+        {action_iri:"https://ns.civics.au/entities/field-studio-explorer-kit#act_record_field_observation",anchor_joint_iri:"https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://ns.civics.au/poiesis/ontology#ArtefactAffordance",topic_iri:"https://ns.civics.au/topic/bitemporal_field_journal",category:"physical"},
+        {action_iri:"https://ns.civics.au/entities/field-studio-explorer-kit#act_calibrate_wgs84_anchor",anchor_joint_iri:"https://ns.civics.au/entities/field-studio-explorer-kit#tripod_hub",capability_iri:"https://ns.civics.au/poiesis/ontology#ArtefactAffordance",topic_iri:"https://ns.civics.au/topic/ocs_local_enu_survey",category:"physical"}
     ],
     developmental_keyframes: [
         { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
@@ -92,10 +92,10 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#gtop",
+    geometry_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#gtop",
     metric_regime: "Euclidean",
     graphs: [{
-        graph_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#poiesis_planting_and_stocking_sockets",
+        graph_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#poiesis_planting_and_stocking_sockets",
         role: "SemanticOverlay",
         morphology: "DirectedMultigraph",
         anchors: [
@@ -137,10 +137,10 @@ let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
 });
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#lod2", topology: true, spatial_index: true });
 let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://qualia.poiesis.org/entities/field-studio-explorer-kit#impostor-src", topology: true, spatial_index: false
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://ns.civics.au/entities/field-studio-explorer-kit#impostor-src", topology: true, spatial_index: false
 });
 let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
     source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16

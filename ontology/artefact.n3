@@ -1,16 +1,15 @@
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix ocs: <https://webizen.au/ontology/ocs#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix charter: <https://ns.civics.au/charter#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/field-studio-explorer-kit> a poiesis:MadeWorldArtefact ;
-    dct:title "Field Studio Geodesy, Spectral Radiometer & GNSS Explorer Kit" ;
-    ocs:epistemicClass "Empirical" ;
-    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket-planting-aref> ;
-    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket-stocking-aref> ;
-    poiesis:hasSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket_entry_or_mount> ;
-    poiesis:hasSocket <https://qualia.poiesis.org/entities/field-studio-explorer-kit#socket_provenance_plaque> ;
-    poiesis:curbMassKg "11.9"^^xsd:decimal ;
-    poiesis:groundContact "plinth_or_tyre_y_0" ;
-    poiesis:epochFrom 2013 ;
-    poiesis:epochTo 2026 .
+<https://ns.civics.au/entities/field-studio-explorer-kit> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Field Studio Geodesy, Radiometer & Explorer Kit" ;
+    poiesis:assetDomain "explorer_kit" ;
+    poiesis:massKg "18.40"^^xsd:decimal ;
+    poiesis:actuationCapability "poiesis.explorer.evaluate_bipedal_gait" ;
+    poiesis:animationClip "StaticRigid" ;
+    charter:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    charter:nonViolent true ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> .

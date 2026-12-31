@@ -1,0 +1,27 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "field-studio-explorer-kit",
+  "org": "poiesis",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/field-studio-explorer-kit-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/field-studio-explorer-kit-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/field-studio-explorer-kit-cartoon.10d",
+  "resolution": 2048,
+  "ktx2_keys": [
+    "textures/ktx2/cdc48829d423379e42c52fc5783f7a25e22fe931b49920ee8242fa768a8b24d1/rgba8.ktx2",
+    "textures/ktx2/0303bc6fef558a2f8da536a69b3ca917df0e80241179822bc23af4237662b571/rgba8.ktx2",
+    "textures/ktx2/fe4de084332226fefb0065f14551b7a891455d13157feecbde22575aa023e936/rgba8.ktx2",
+    "textures/ktx2/36920d8a7cb02d9d942935d2b6ca45f333056479e31f4887be998ba2be584f02/rgba8.ktx2",
+    "textures/ktx2/b452f2ff14eff50664b72a4b62b41a7af7c930bdf9af143d06c1729c0d8a6e40/rgba8.ktx2",
+    "textures/ktx2/bab753cd88e169ea0a6c64291d731fd0b2fe4c09df098e041a3ea091d065a8ab/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/field-studio-explorer-kit",
+  "png_textures": [
+    "dist/textures/cdc48829d423379e42c52fc5783f7a25e22fe931b49920ee8242fa768a8b24d1.png",
+    "dist/textures/0303bc6fef558a2f8da536a69b3ca917df0e80241179822bc23af4237662b571.png",
+    "dist/textures/fe4de084332226fefb0065f14551b7a891455d13157feecbde22575aa023e936.png",
+    "dist/textures/36920d8a7cb02d9d942935d2b6ca45f333056479e31f4887be998ba2be584f02.png",
+    "dist/textures/b452f2ff14eff50664b72a4b62b41a7af7c930bdf9af143d06c1729c0d8a6e40.png",
+    "dist/textures/bab753cd88e169ea0a6c64291d731fd0b2fe4c09df098e041a3ea091d065a8ab.png"
+  ]
+}

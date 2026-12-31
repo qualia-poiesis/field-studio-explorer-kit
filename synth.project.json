@@ -3,7 +3,7 @@
   "name": "field-studio-explorer-kit",
   "domain": "made_world",
   "work_packet": "FIELD-STUDIO-KIT-V2",
-  "entity_iri": "https://qualia.poiesis.org/entities/field-studio-explorer-kit",
+  "entity_iri": "https://ns.civics.au/entities/field-studio-explorer-kit",
   "entry_source": "source/field-studio-explorer-kit.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

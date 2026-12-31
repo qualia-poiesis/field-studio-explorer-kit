@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 31808,
-    "path": "\\\\?\\C:\\github\\poiesis\\field-studio-explorer-kit\\dist\\field-studio-explorer-kit.10d",
+    "path": "\\/?/<workspace>/poiesis\\field-studio-explorer-kit/dist\\field-studio-explorer-kit.10d",
     "sha256": "a3517492c93a6c567fe224f367ef3ceddc711becaea72a10d1ad828a5a5c927f"
   },
   "textures": {
