@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 108800,
-    "path": "\\\\?\\C:\\github\\poiesis\\field-studio-explorer-kit\\dist\\field-studio-explorer-kit.10d",
+    "path": "field-studio-explorer-kit/dist/field-studio-explorer-kit.10d",
     "sha256": "eb467dbb23e5850c7214aca3b3f1442c8b9b01893825956362d39da88f5194b7"
   },
   "textures": {
     "asset_key": "outputs/field-studio-explorer-kit.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\field-studio-explorer-kit\\dist\\field-studio-explorer-kit.hmc",
+    "hmc_path": "field-studio-explorer-kit/dist/field-studio-explorer-kit.hmc",
     "hmc_sha256": "5bd4eacd7941143992850aace4be925a616fc6a6bf833363c2202e0370cfb968",
     "requested": 0,
     "resident": 0
